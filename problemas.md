@@ -1,0 +1,1 @@
+- tivemos problemas com a escolha das bases de dados. inicialmente iriamos fazer uma correlação entre a base de dadods dos jogos e das consolas, mas depois decidimos juntar uma base de dados de jogos com outra que possuia as vendas, para identificar se existe correlação entre vendas e o score.
